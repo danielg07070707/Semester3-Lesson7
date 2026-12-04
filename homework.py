@@ -11,6 +11,17 @@
 # and print "Yuck!" if flavour is "banana"
 
 flavour = "chocolate"
+match flavour:
+    case "chocolate":
+        print("Yum! Chocolate!")
+    case "strawberry":
+        print("Sweet! Strawberry!")
+    case "banana":
+        print("Yuck!")
+    case _:
+        print("unknown thing detected")
+
+
 
 # Exercise two:
 # TODO: use a match case statement, 
@@ -18,5 +29,14 @@ flavour = "chocolate"
 # print "Weekday" if day is neither "Saturday" or "Sunday".
 
 day = "Monday"
+
+match day:
+    case "Saturday" | "Sunday":
+        print("Weekend")
+    case "Monday" | "Tuesday" | "Wednesday" | "Thursday" | "Friday":
+        print("Weekday")
+    case _:
+        print("Not a day")
+
 
 
